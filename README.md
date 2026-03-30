@@ -33,6 +33,10 @@ For the complete and up-to-date list of supported databases and connection-token
 - ConnectorX repository: <https://github.com/sfu-db/connector-x/>
 - Database connection tokens: <https://github.com/sfu-db/connector-x/tree/main/docs/databases>
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/gigamori-mcp-run-sql-connectorx).
+
 ## Getting Started
 
 ```bash
